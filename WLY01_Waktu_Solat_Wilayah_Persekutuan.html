@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Waktu Solat WLY01 Wilayah Persekutuan - Kuala Lumpur & Putrajaya | WaktuSolat.my</title>
+<meta name="description" content="Waktu solat terkini untuk Kuala Lumpur & Putrajaya, Wilayah Persekutuan. Zon JAKIM WLY01. Data rasmi terus dari Portal e-Solat JAKIM Malaysia.">
+<meta name="keywords" content="waktu solat Kuala Lumpur & Putrajaya, solat Wilayah Persekutuan, zon WLY01, prayer time Kuala Lumpur & Putrajaya Malaysia, e-solat WLY01">
+<!-- Google AdSense - Replace ca-pub-XXXXXXXXXXXXXXXX with your Publisher ID after approval -->
+<!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:100%;height:100%;overflow:hidden}
+body{background:#060c0c;color:#f0e6cc;font-family:'Segoe UI',Arial,sans-serif;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;}
+.bg{position:fixed;inset:0;z-index:0;background:radial-gradient(ellipse 110% 50% at 50% 0%,#0d3535 0%,transparent 65%),radial-gradient(ellipse 55% 35% at 0% 100%,#1a2600 0%,transparent 55%),radial-gradient(ellipse 55% 35% at 100% 100%,#001825 0%,transparent 55%),#060c0c;}
+.bg-grid{position:fixed;inset:0;z-index:0;opacity:0.04;background-image:linear-gradient(rgba(201,168,76,1) 1px,transparent 1px),linear-gradient(90deg,rgba(201,168,76,1) 1px,transparent 1px);background-size:65px 65px;}
+.back-bar{position:fixed;top:0;left:0;right:0;z-index:200;background:rgba(6,12,12,0.92);border-bottom:1px solid rgba(201,168,76,0.15);padding:8px 20px;display:flex;align-items:center;justify-content:space-between;}
+.back-link{text-decoration:none;color:rgba(201,168,76,0.8);font-size:0.75rem;letter-spacing:0.12em;display:flex;align-items:center;gap:6px;transition:color 0.2s;}
+.back-link:hover{color:#f0d080;}
+.source-badge{font-size:0.65rem;color:rgba(255,255,255,0.35);letter-spacing:0.08em;}
+.ad-strip{position:fixed;bottom:0;left:0;right:0;z-index:200;background:rgba(6,12,12,0.95);border-top:1px solid rgba(201,168,76,0.1);padding:6px 20px;text-align:center;min-height:60px;display:flex;align-items:center;justify-content:center;}
+.ad-small{color:rgba(90,72,32,0.8);font-size:0.6rem;letter-spacing:0.12em;text-transform:uppercase;border:1px dashed rgba(201,168,76,0.2);padding:8px 40px;border-radius:4px;width:100%;max-width:468px;}
+.wrapper{position:relative;z-index:10;width:96%;max-width:1200px;padding:50px 32px 70px;display:flex;flex-direction:column;gap:16px;}
+/* HEADER */
+.header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(201,168,76,0.2);padding-bottom:14px;gap:12px;}
+.h-left{display:flex;flex-direction:column;gap:4px;}
+.h-center{text-align:center;flex:1;}
+.h-right{display:flex;flex-direction:column;align-items:flex-end;gap:6px;}
+.arabic-big{font-size:2.6rem;color:#f0d080;text-shadow:0 0 50px rgba(201,168,76,0.3);line-height:1.2;font-family:'Traditional Arabic','Arabic Typesetting',Arial,sans-serif;}
+.title-en{font-size:0.72rem;letter-spacing:0.28em;color:#9a8a6a;text-transform:uppercase;margin-top:4px;}
+.live-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(180,20,20,0.9);border:1px solid #ff5555;border-radius:4px;padding:4px 12px;font-size:0.7rem;font-weight:700;letter-spacing:0.18em;color:#fff;}
+.live-dot{width:7px;height:7px;border-radius:50%;background:#ff4444;animation:blink 1s infinite;}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0.2}}
+.zone-chip{font-size:1.6rem;font-weight:700;color:#c9a84c;letter-spacing:0.1em;}
+.state-chip{font-size:0.72rem;color:#9a8a6a;letter-spacing:0.12em;text-transform:uppercase;}
+.area-chip{font-size:0.68rem;color:#9a8a6a;line-height:1.5;text-align:right;max-width:220px;}
+/* CLOCK */
+.clock-row{display:flex;align-items:center;justify-content:space-between;gap:16px;}
+.date-col{display:flex;flex-direction:column;gap:5px;min-width:180px;}
+.date-col.right{align-items:flex-end;text-align:right;}
+.date-label{font-size:0.65rem;letter-spacing:0.2em;color:#c9a84c;text-transform:uppercase;}
+.date-main{font-size:0.92rem;color:#f0e6cc;letter-spacing:0.04em;}
+.date-hijri{font-size:1rem;color:#f0d080;font-family:'Traditional Arabic','Arabic Typesetting',Arial,sans-serif;}
+.clock-center{display:flex;flex-direction:column;align-items:center;}
+.clock-digits{display:flex;align-items:flex-end;gap:3px;}
+.clock-hm{font-size:5.5rem;font-weight:700;color:#f0d080;line-height:1;letter-spacing:0.04em;text-shadow:0 0 60px rgba(201,168,76,0.3);font-family:'Courier New',monospace;font-variant-numeric:tabular-nums;}
+.clock-sec{font-size:3.2rem;font-weight:300;color:#5a4820;padding-bottom:10px;font-family:'Courier New',monospace;font-variant-numeric:tabular-nums;}
+/* BANNERS */
+.banner-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.banner{border:1px solid rgba(201,168,76,0.22);border-radius:10px;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:10px;background:linear-gradient(135deg,rgba(201,168,76,0.07),rgba(13,55,55,0.12));position:relative;overflow:hidden;}
+.banner::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,#c9a84c,transparent);}
+.b-label{font-size:0.6rem;letter-spacing:0.2em;color:#9a8a6a;text-transform:uppercase;margin-bottom:3px;}
+.b-name{font-size:1.55rem;font-weight:700;color:#f0d080;letter-spacing:0.05em;}
+.b-arabic{font-size:1rem;color:#c9a84c;font-family:'Traditional Arabic','Arabic Typesetting',Arial,sans-serif;}
+.b-since{font-size:0.82rem;color:#9a8a6a;margin-top:2px;}
+.b-icon{font-size:2.2rem;line-height:1;}
+.b-countdown{font-size:2.4rem;font-weight:700;color:#f0e6cc;letter-spacing:0.03em;text-align:right;font-family:'Courier New',monospace;font-variant-numeric:tabular-nums;}
+.b-cd-lbl{font-size:0.6rem;letter-spacing:0.18em;color:#9a8a6a;text-transform:uppercase;text-align:right;margin-top:3px;}
+/* PRAYER GRID */
+.prayer-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;}
+.pcard{background:rgba(255,255,255,0.028);border:1px solid rgba(201,168,76,0.1);border-radius:10px;padding:14px 4px 12px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:5px;position:relative;overflow:hidden;transition:all 0.5s;}
+.pcard::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:transparent;transition:background 0.5s;}
+.pcard.active{background:rgba(201,168,76,0.16);border-color:rgba(201,168,76,0.5);box-shadow:0 0 20px rgba(201,168,76,0.1);}
+.pcard.active::after{background:linear-gradient(90deg,transparent,#c9a84c,transparent);}
+.pcard.next-p{border-color:rgba(13,110,110,0.45);background:rgba(13,110,110,0.15);}
+.pcard.next-p::after{background:linear-gradient(90deg,transparent,#0d7070,transparent);}
+.pcard.passed{opacity:0.3;}
+.pc-icon{font-size:1.4rem;line-height:1;}
+.pc-arabic{font-size:1.05rem;color:#f0d080;line-height:1.2;font-family:'Traditional Arabic','Arabic Typesetting',Arial,sans-serif;}
+.pc-name{font-size:0.62rem;letter-spacing:0.14em;color:#9a8a6a;text-transform:uppercase;}
+.pc-time{font-size:1.45rem;font-weight:700;color:#f0e6cc;letter-spacing:0.04em;font-family:'Courier New',monospace;font-variant-numeric:tabular-nums;margin-top:2px;}
+.pcard.active .pc-time{color:#f0d080;}.pcard.next-p .pc-time{color:#5ecece;}
+.pc-dot{width:6px;height:6px;border-radius:50%;background:transparent;}
+.pcard.active .pc-dot{background:#c9a84c;box-shadow:0 0 7px #c9a84c;animation:blink 1.5s infinite;}
+.pcard.next-p .pc-dot{background:#4ecdc4;box-shadow:0 0 7px #4ecdc4;}
+/* FOOTER */
+.footer-bar{display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(201,168,76,0.12);padding-top:10px;font-size:0.62rem;letter-spacing:0.16em;color:#5a4820;text-transform:uppercase;}
+.footer-arabic{font-family:'Traditional Arabic','Arabic Typesetting',Arial,sans-serif;font-size:0.9rem;color:rgba(201,168,76,0.3);}
+/* LOADING STATE */
+.loading-msg{position:fixed;inset:0;z-index:500;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#060c0c;}
+.loading-spin{width:40px;height:40px;border:3px solid rgba(201,168,76,0.15);border-top-color:#c9a84c;border-radius:50%;animation:spin 0.8s linear infinite;}
+@keyframes spin{to{transform:rotate(360deg)}}
+.loading-txt{font-size:0.8rem;letter-spacing:0.2em;color:#9a8a6a;text-transform:uppercase;}
+.data-source{font-size:0.6rem;color:#5a4820;letter-spacing:0.12em;margin-top:4px;}
+</style>
+</head>
+<body>
+<div class="bg"></div>
+<div class="bg-grid"></div>
+
+<!-- Loading screen -->
+<div class="loading-msg" id="loadingMsg">
+  <div class="loading-spin"></div>
+  <div class="loading-txt">Memuatkan dari JAKIM E-Solat...</div>
+  <div class="data-source">e-solat.gov.my</div>
+</div>
+
+<div class="back-bar">
+  <a href="../index.html" class="back-link">&#8592; Kembali ke Semua Zon</a>
+  <span class="source-badge">Data: e-solat.gov.my (JAKIM)</span>
+</div>
+
+<div class="ad-strip">
+  <!-- Replace with actual AdSense ad unit code -->
+  <div class="ad-small">Iklan / Advertisement</div>
+</div>
+
+<div class="wrapper" id="mainContent" style="display:none">
+  <div class="header">
+    <div class="h-left">
+      <div class="zone-chip">WLY01</div>
+      <div class="state-chip">&#x1F1F2;&#x1F1FE; Wilayah Persekutuan</div>
+    </div>
+    <div class="h-center">
+      <div class="arabic-big">&#x648;&#x64E;&#x642;&#x652;&#x62A;&#x64F; &#x627;&#x644;&#x635;&#x651;&#x644;&#x627;&#x629;</div>
+      <div class="title-en">Waktu Solat &bull; Prayer Times</div>
+    </div>
+    <div class="h-right">
+      <div class="live-badge"><div class="live-dot"></div>LIVE</div>
+      <div class="area-chip">Kuala Lumpur & Putrajaya</div>
+    </div>
+  </div>
+
+  <div class="clock-row">
+    <div class="date-col">
+      <div class="date-label">Tarikh Masihi</div>
+      <div class="date-main" id="date-my">-</div>
+      <div class="date-hijri" id="date-hi">-</div>
+    </div>
+    <div class="clock-center">
+      <div class="clock-digits">
+        <div class="clock-hm" id="clk-hm">00:00</div>
+        <div class="clock-sec" id="clk-ss">00</div>
+      </div>
+    </div>
+    <div class="date-col right">
+      <div class="date-label">Zon JAKIM</div>
+      <div class="date-main" style="color:#c9a84c;font-weight:700;font-size:1.1rem">WLY01</div>
+      <div class="date-main" style="font-size:0.75rem;color:#9a8a6a">Wilayah Persekutuan</div>
+    </div>
+  </div>
+
+  <div class="banner-row">
+    <div class="banner">
+      <div>
+        <div class="b-label">Waktu Solat Sekarang</div>
+        <div class="b-name" id="cur-name">-</div>
+        <div class="b-arabic" id="cur-ar"></div>
+        <div class="b-since" id="cur-since"></div>
+      </div>
+      <div class="b-icon" id="cur-icon">&#x1F319;</div>
+    </div>
+    <div class="banner">
+      <div>
+        <div class="b-label">Waktu Solat Seterusnya</div>
+        <div class="b-name" id="nxt-name">-</div>
+        <div class="b-arabic" id="nxt-ar"></div>
+        <div class="b-since" id="nxt-time"></div>
+      </div>
+      <div>
+        <div class="b-countdown" id="cdown">-</div>
+        <div class="b-cd-lbl">Masa Berbaki</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prayer-grid" id="pgrid"></div>
+
+  <div class="footer-bar">
+    <span>Sumber: e-solat.gov.my (JAKIM)</span>
+    <span class="footer-arabic">&#x628;&#x650;&#x633;&#x652;&#x645;&#x650; &#x627;&#x644;&#x644;&#x651;&#x647;&#x650; &#x627;&#x644;&#x631;&#x651;&#x62D;&#x652;&#x645;&#x646;&#x650; &#x627;&#x644;&#x631;&#x651;&#x62D;&#x650;&#x64A;&#x645;</span>
+    <span>Zon WLY01 &bull; Wilayah Persekutuan</span>
+  </div>
+</div>
+
+<script>
+var ZONE = 'WLY01';
+
+var PRAYERS = [
+  {key:'imsak',   name:'Imsak',   ar:'&#x625;&#x645;&#x633;&#x627;&#x643;', icon:'&#x1F319;'},
+  {key:'subuh',   name:'Subuh',   ar:'&#x635;&#x628;&#x62D;',               icon:'&#x1F305;'},
+  {key:'syuruk',  name:'Syuruk',  ar:'&#x634;&#x631;&#x648;&#x642;',        icon:'&#x2600;&#xFE0F;'},
+  {key:'zohor',   name:'Zohor',   ar:'&#x638;&#x647;&#x631;',               icon:'&#x1F324;&#xFE0F;'},
+  {key:'asar',    name:'Asar',    ar:'&#x639;&#x635;&#x631;',               icon:'&#x1F307;'},
+  {key:'maghrib', name:'Maghrib', ar:'&#x645;&#x63A;&#x631;&#x628;',        icon:'&#x1F306;'},
+  {key:'isyak',   name:'Isyak',   ar:'&#x639;&#x634;&#x627;&#x621;',        icon:'&#x1F30C;'},
+];
+
+var HIJRI_M = ['Muharram','Safar','Rabiulawal','Rabiulakhir','Jamadilawal','Jamadilakhir','Rejab','Syaaban','Ramadan','Syawal','Zulkaedah','Zulhijjah'];
+var DAYS    = ['Ahad','Isnin','Selasa','Rabu','Khamis','Jumaat','Sabtu'];
+var MONTHS  = ['Januari','Februari','Mac','April','Mei','Jun','Julai','Ogos','September','Oktober','November','Disember'];
+
+var solatData = null, hijriStr = '';
+
+// ── FETCH FROM OFFICIAL JAKIM e-solat.gov.my ──────────────────
+var JAKIM_URL    = 'https://www.e-solat.gov.my/index.php?r=esolatApi/TakwimSolat&period=today&zone=' + ZONE;
+var FALLBACK_BASE = 'https://api.waktusolat.app/v2/solat/';
+
+function fetchSolat() {
+  // PRIMARY: Official JAKIM Portal e-Solat
+  return fetch(JAKIM_URL)
+    .then(function(r) { return r.json(); })
+    .then(function(j) {
+      var pt = j.prayerTime && j.prayerTime[0];
+      if (!pt) throw new Error('empty JAKIM response');
+      return {
+        imsak:   pt.imsak,
+        subuh:   pt.fajr,
+        syuruk:  pt.syuruk,
+        zohor:   pt.dhuhr,
+        asar:    pt.asr,
+        maghrib: pt.maghrib,
+        isyak:   pt.isha
+      };
+    })
+    .catch(function() {
+      // FALLBACK: api.waktusolat.app (mirrors JAKIM data)
+      var n = new Date(), y = n.getFullYear();
+      var m = String(n.getMonth()+1).padStart(2,'0');
+      return fetch(FALLBACK_BASE + ZONE + '?year=' + y + '&month=' + m)
+        .then(function(r) { return r.json(); })
+        .then(function(j) {
+          var day = n.getDate();
+          var e = (j.prayers||[]).find(function(p) { return p.day === day; });
+          if (!e) throw new Error('no entry');
+          return {
+            imsak:   e.imsak,
+            subuh:   e.fajr   || e.subuh,
+            syuruk:  e.syuruk || e.sunrise,
+            zohor:   e.dhuhr  || e.zohor,
+            asar:    e.asr    || e.asar,
+            maghrib: e.maghrib,
+            isyak:   e.isha   || e.isyak
+          };
+        });
+    });
+}
+
+function fetchHijri() {
+  var n = new Date();
+  return fetch('https://api.aladhan.com/v1/gToH?date=' + n.getDate() + '-' + (n.getMonth()+1) + '-' + n.getFullYear())
+    .then(function(r) { return r.json(); })
+    .then(function(j) {
+      var h = j.data.hijri;
+      return h.day + ' ' + HIJRI_M[parseInt(h.month.number)-1] + ' ' + h.year + 'H';
+    })
+    .catch(function() { return ''; });
+}
+
+// ── UTILS ─────────────────────────────────────────────────────
+function pad(n) { return String(n).padStart(2,'0'); }
+function to12h(t) {
+  if (!t) return '-';
+  var p = t.split(':'), h = parseInt(p[0]), m = p[1];
+  var ampm = h >= 12 ? 'PM' : 'AM';
+  h = h % 12; h = h ? h : 12;
+  return h + ':' + m + ' ' + ampm;
+}
+function toMins(t) {
+  if (!t) return 9999;
+  var c = t.replace(/ *(AM|PM)/i, ''), p = c.split(':');
+  return parseInt(p[0])*60 + parseInt(p[1]);
+}
+function getStatus() {
+  var n = new Date(), nowM = n.getHours()*60 + n.getMinutes();
+  var times = PRAYERS.map(function(p) { return {key:p.key, mins:toMins(solatData[p.key])}; });
+  var active = -1, next = -1;
+  for (var i = 0; i < times.length; i++) if (nowM >= times[i].mins) active = i;
+  next = (active+1 < times.length) ? active+1 : -1;
+  return {active:active, next:next, times:times};
+}
+function fmtCD(targetMins) {
+  var n = new Date(), nowS = n.getHours()*3600 + n.getMinutes()*60 + n.getSeconds();
+  var diff = targetMins*60 - nowS; if (diff < 0) diff += 86400;
+  var h = Math.floor(diff/3600), m = Math.floor((diff%3600)/60), s = diff%60;
+  return h > 0 ? h+'j '+pad(m)+'m '+pad(s)+'s' : pad(m)+'m '+pad(s)+'s';
+}
+function S(id,v) { var e=document.getElementById(id); if(e) e.textContent=v; }
+function H(id,v) { var e=document.getElementById(id); if(e) e.innerHTML=v; }
+
+// ── TICK ──────────────────────────────────────────────────────
+function tick() {
+  if (!solatData) return;
+  var n = new Date();
+  var h = n.getHours(), ampm = h >= 12 ? 'PM' : 'AM';
+    h = h % 12; h = h ? h : 12;
+    S('clk-hm', h + ':' + pad(n.getMinutes()) + ' ' + ampm);
+  S('clk-ss', pad(n.getSeconds()));
+  S('date-my', DAYS[n.getDay()]+', '+n.getDate()+' '+MONTHS[n.getMonth()]+' '+n.getFullYear());
+  S('date-hi', hijriStr);
+
+  var st = getStatus(), active = st.active, next = st.next, times = st.times;
+
+  if (active >= 0) {
+    var p = PRAYERS[active];
+    S('cur-name', p.name); H('cur-ar', p.ar);
+    S('cur-since', 'Sejak ' + to12h(solatData[p.key])); H('cur-icon', p.icon);
+  } else { S('cur-name','Sebelum Imsak'); H('cur-ar',''); S('cur-since',''); }
+
+  if (next >= 0) {
+    var np = PRAYERS[next];
+    S('nxt-name', np.name); H('nxt-ar', np.ar);
+    S('nxt-time', to12h(solatData[np.key])); S('cdown', fmtCD(times[next].mins));
+  } else { S('nxt-name','Selesai'); H('nxt-ar',''); S('nxt-time',''); S('cdown','-'); }
+
+  var g = document.getElementById('pgrid');
+  if (g) {
+    var html = '';
+    for (var i = 0; i < PRAYERS.length; i++) {
+      var p2 = PRAYERS[i], cls = 'pcard';
+      if (i === active) cls += ' active';
+      else if (i === next) cls += ' next-p';
+      else if (i < active) cls += ' passed';
+      html += '<div class="'+cls+'">'
+        + '<div class="pc-icon">'+p2.icon+'</div>'
+        + '<div class="pc-arabic">'+p2.ar+'</div>'
+        + '<div class="pc-name">'+p2.name+'</div>'
+        + '<div class="pc-time">'+to12h(solatData[p2.key])+'</div>'
+        + '<div class="pc-dot"></div>'
+        + '</div>';
+    }
+    g.innerHTML = html;
+  }
+}
+
+// ── INIT ──────────────────────────────────────────────────────
+Promise.all([fetchSolat(), fetchHijri()])
+  .then(function(r) {
+    solatData = r[0]; hijriStr = r[1];
+    // Hide loading, show content
+    var lm = document.getElementById('loadingMsg');
+    var mc = document.getElementById('mainContent');
+    if (lm) lm.style.display = 'none';
+    if (mc) mc.style.display = 'flex';
+    tick();
+    setInterval(tick, 1000);
+    // Auto-refresh at midnight
+    function sched() {
+      var now = new Date();
+      var ms = new Date(now.getFullYear(), now.getMonth(), now.getDate()+1) - now;
+      setTimeout(function() {
+        Promise.all([fetchSolat(), fetchHijri()]).then(function(r2) {
+          solatData = r2[0]; hijriStr = r2[1]; sched();
+        });
+      }, ms + 5000);
+    }
+    sched();
+  })
+  .catch(function() {
+    var lm = document.getElementById('loadingMsg');
+    if (lm) lm.innerHTML = '<div style="color:#c9a84c;font-size:1rem;text-align:center;padding:20px">Gagal memuatkan data.<br><small style="color:#9a8a6a;font-size:0.75rem">Sila semak sambungan internet anda.<br>Data diambil dari e-solat.gov.my</small><br><br><button onclick="location.reload()" style="background:#c9a84c;border:none;padding:10px 24px;border-radius:6px;cursor:pointer;font-weight:700;margin-top:8px">Cuba Semula</button></div>';
+  });
+</script>
+</body>
+</html>
